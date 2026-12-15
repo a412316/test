@@ -29,5 +29,14 @@
 ||adg.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe2b:5ea
 ||mini.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:1cbb:7216:e27e:3235
 ||fnos.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe54:daac
+||gitea.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||id.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||substore.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||grafana.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||s3.crazy1226.xyz^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||bitwarden.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||local.crazy1226.xyz^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||sun-panel.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
+||neko.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
 ||op51.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:a6a9:30ff:fe19:fd44
   
