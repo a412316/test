@@ -1,23 +1,33 @@
 # > 自用内网DNS重写
-||openwrt.xiao2026.com^$dnsrewrite=192.168.50.1
-||pve.xiao2026.com^$dnsrewrite=192.168.50.4
-||vpn.xiao2026.com^$dnsrewrite=192.168.50.5
-||tailscale.xiao2026.com^$dnsrewrite=192.168.50.6
-||sw.xiao2026.com^$dnsrewrite=192.168.50.7
-||ax9000.xiao2026.com^$dnsrewrite=192.168.50.7
-||adg.xiao2026.com^$dnsrewrite=192.168.50.7
-||cloudflare.xiao2026.com^$dnsrewrite=192.168.50.8
-||fnos.xiao2026.com^$dnsrewrite=192.168.50.11
-||gitea.xiao2026.com^$dnsrewrite=192.168.50.12
-||id.xiao2026.com^$dnsrewrite=192.168.50.12
-||substore.xiao2026.com^$dnsrewrite=192.168.50.12
-||grafana.xiao2026.com^$dnsrewrite=192.168.50.12
-||s3.crazy1226.xyz^$dnsrewrite=192.168.50.12
-||bitwarden.xiao2026.com^$dnsrewrite=192.168.50.12
-||local.crazy1226.xyz^$dnsrewrite=192.168.50.12
-||sun-panel.xiao2026.com^$dnsrewrite=192.168.50.12
-||neko.xiao2026.com^$dnsrewrite=192.168.50.12
-||mini.xiao2026.com^$dnsrewrite=192.168.50.91
-||op51.xiao2026.com^$dnsrewrite=192.168.51.1
 
+# IPv4
+||openwrt.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.1
+||pve.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.4
+||vpn.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.5
+||tailscale.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
+||sw.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
+||ax9000.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
+||adg.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
+||cloudflare.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.8
+||fnos.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.11
+||gitea.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||id.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||substore.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||grafana.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||s3.crazy1226.xyz^$dnstype=A,dnsrewrite=192.168.50.12
+||bitwarden.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||local.crazy1226.xyz^$dnstype=A,dnsrewrite=192.168.50.12
+||sun-panel.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||neko.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
+||mini.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.91
+||op51.xiao2026.com^$dnstype=A,dnsrewrite=192.168.51.1
+
+# IPv6
+||openwrt.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe96:1b3a
+||vpn.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe8a:96eb
+||tailscale.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe2b:5ea
+||adg.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe2b:5ea
+||mini.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:1cbb:7216:e27e:3235
+||fnos.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe54:daac
+||op51.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:a6a9:30ff:fe19:fd44
   
