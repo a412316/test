@@ -8,6 +8,7 @@
 ||sw.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
 ||ax9000.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
 ||adg.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
+||mihomo.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.7
 ||cloudflare.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.8
 ||fnos.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.11
 ||gitea.xiao2026.com^$dnstype=A,dnsrewrite=192.168.50.12
@@ -29,6 +30,7 @@
 ||sw.xiao2026.com^$dnstype=AAAA,dnsrewrite=192.168.50.7
 ||ax9000.xiao2026.com^$dnstype=AAAA,dnsrewrite=192.168.50.7
 ||adg.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe2b:5ea
+||mihomo.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe2b:5ea
 ||mini.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:1cbb:7216:e27e:3235
 ||fnos.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:be24:11ff:fe54:daac
 ||gitea.xiao2026.com^$dnstype=AAAA,dnsrewrite=fd4d:bdb8:9948:0:2ecf:67ff:feab:5287
